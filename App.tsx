@@ -1,11 +1,11 @@
 
 import React, { useState, useCallback, useEffect, useRef } from 'react';
 import { GoogleGenAI } from "@google/genai";
-import { Scene, UserInput, Dialect, AspectRatio, ActiveTab, SavedProject, ImageMergeInput, SubjectType } from './types';
-import { SCENE_TEMPLATES_8, SCENE_TEMPLATES_4, DIALECTS, ASPECT_RATIOS, IMAGE_STYLES, BACKGROUND_STYLES, VIEW_ANGLES, CAMERA_VIEWS, STORY_THEMES, SIGNBOARD_STYLES, SCENE_MOODS, DIALOGUE_STYLES } from './constants';
-import { SceneCard } from './components/SceneCard';
-import { generateStoryScript, generateSceneImage, generateMergedImage, startVideoGeneration, checkVideoStatus } from './services/geminiService';
-import { playSound } from './utils/audio';
+import { Scene, UserInput, Dialect, AspectRatio, ActiveTab, SavedProject, ImageMergeInput, SubjectType } from '@/types';
+import { SCENE_TEMPLATES_8, SCENE_TEMPLATES_4, DIALECTS, ASPECT_RATIOS, IMAGE_STYLES, BACKGROUND_STYLES, VIEW_ANGLES, CAMERA_VIEWS, STORY_THEMES, SIGNBOARD_STYLES, SCENE_MOODS, DIALOGUE_STYLES } from '@/constants';
+import { SceneCard } from '@/components/SceneCard';
+import { generateStoryScript, generateSceneImage, generateMergedImage, startVideoGeneration, checkVideoStatus } from '@/services/geminiService';
+import { playSound } from '@/utils/audio';
 
 const App: React.FC = () => {
   const [activeTab, setActiveTab] = useState<ActiveTab>('Dashboard');
