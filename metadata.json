@@ -1,0 +1,8 @@
+{
+  "name": "CGI 3.65 UBAH SUAI",
+  "description": "An advanced tool to generate 8-scene high-conversion video stories with AI images, scripts, and Malaysian dialects.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
